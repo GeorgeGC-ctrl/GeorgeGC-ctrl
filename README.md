@@ -1,35 +1,29 @@
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=GeorgeGC-ctrl&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226331710%3Fv%3D4&amp;mode=light&amp;v=2026-11-11"><img src="https://www.gitskins.com/api/section/map-graph?username=GeorgeGC-ctrl&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226331710%3Fv%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Mapa de los proyectos públicos de George, conectados por lenguaje"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=GeorgeGC-ctrl&amp;mode=light&amp;v=2026-11-11"><img src="https://www.gitskins.com/api/section/map-legend?username=GeorgeGC-ctrl&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Lenguajes del mapa"></picture>
+<p align="center"><a href="https://github.com/GeorgeGC-ctrl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226331710%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226331710%3Fv%3D4&amp;mode=light" width="100%" alt="GeorgeGC, perfil en estilo plano técnico"></picture></a></p>
 
-# Hola, soy George 👋
+<p align="center">
+<a href="https://github.com/GeorgeGC-ctrl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" height="32" alt="GitHub de George"></picture></a>
+<a href="https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=light" height="32" alt="Northwind: proyecto final"></picture></a>
+<a href="https://github.com/GeorgeGC-ctrl?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" height="32" alt="Repositorios"></picture></a>
+</p>
 
-Desarrollador full-stack. Trabajo con JavaScript y C#, desde la interfaz hasta la base de datos.
+**Hola, soy George.** Desarrollador full-stack. Trabajo con JavaScript y C#, desde la interfaz hasta la base de datos.
 
-## Proyectos de cerca
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" width="100%" alt="Proyectos seleccionados"></picture>
 
-### [B.E.S.M.A. (MindTrack)](https://besma-care.vercel.app)
+<p align="center"><a href="https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=light" width="49%" alt="Northwind: proyecto final de programación avanzada"></picture></a>&nbsp;<a href="https://github.com/GeorgeGC-ctrl/Proyecto-prog-avanzada"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=light" width="49%" alt="Sistema de inventario en C#"></picture></a></p>
 
-Aplicación web de seguimiento de salud mental para atención primaria: registro diario de ánimo, medicamentos, citas y reportes visuales.
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| **[B.E.S.M.A. (MindTrack)](https://besma-care.vercel.app)** | Seguimiento de salud mental para atención primaria: ánimo, medicamentos, citas y reportes | JavaScript, Node.js, Express, Prisma |
+| **[Northwind: proyecto final](https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-)** | Gestión de productos, categorías y suplidores, con arquitectura por capas y pruebas unitarias | C#, .NET 8, WinForms, xUnit |
+| **[Sistema de inventario](https://github.com/GeorgeGC-ctrl/Proyecto-prog-avanzada)** | Gestión de productos, órdenes y suplidores | C#, .NET 8, EF Core, SQL Server |
 
-`JavaScript` `Node.js` `Express` `Prisma`
+**Frontend:** JavaScript · React · Tailwind CSS<br>
+**Backend:** Node.js · Express · C# / .NET<br>
+**Datos:** PostgreSQL · SQL Server · Prisma
 
-### Proyectos en C#
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" width="100%" alt="Actividad de contribuciones"></picture>
 
-<a href="https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=GeorgeGC-ctrl&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=light&amp;v=2026-11-11"><img src="https://www.gitskins.com/api/section/map-card?username=GeorgeGC-ctrl&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Northwind: proyecto final de programación avanzada"></picture></a> <a href="https://github.com/GeorgeGC-ctrl/Proyecto-prog-avanzada"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=GeorgeGC-ctrl&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=light&amp;v=2026-11-11"><img src="https://www.gitskins.com/api/section/map-card?username=GeorgeGC-ctrl&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Sistema de inventario en C#"></picture></a>
+<a href="https://github.com/GeorgeGC-ctrl"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;mode=light" width="100%" alt="Actividad de contribuciones de George"></picture></a>
 
-- **[Northwind: proyecto final](https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-):** gestión de productos, categorías y suplidores, con arquitectura por capas y pruebas unitarias. `.NET 8` `WinForms` `xUnit`
-- **[Sistema de inventario](https://github.com/GeorgeGC-ctrl/Proyecto-prog-avanzada):** productos, órdenes y suplidores. `.NET 8` `Entity Framework Core` `SQL Server`
-
-## Tecnologías
-
-| | |
-|---|---|
-| **Frontend** | JavaScript · React · Tailwind CSS |
-| **Backend** | Node.js · Express · C# / .NET |
-| **Datos** | PostgreSQL · SQL Server · Prisma |
-
-## Actividad
-
-<picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=GeorgeGC-ctrl&amp;mode=light&amp;v=2026-11-11"><img src="https://www.gitskins.com/api/section/atlas-log?username=GeorgeGC-ctrl&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Contribuciones de las últimas 26 semanas y racha"></picture>
-
-<sub>Project Map · hecho con <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+<sub>Blueprint CAD · hecho con <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
