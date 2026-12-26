@@ -10,6 +10,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" width="100%" alt="Proyectos seleccionados"></picture>
 
+<p align="center"><a href="https://besma-care.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mindtrack-dark.svg"><img src="assets/mindtrack-light.svg" width="99%" alt="B.E.S.M.A. (MindTrack): seguimiento de salud mental en atención primaria. Ver la web"></picture></a></p>
+
 <p align="center"><a href="https://github.com/GeorgeGC-ctrl/Final-Project-Prog.-Avanzada-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=0&amp;r=Final-Project-Prog.-Avanzada-&amp;mode=light" width="49%" alt="Northwind: proyecto final de programación avanzada"></picture></a>&nbsp;<a href="https://github.com/GeorgeGC-ctrl/Proyecto-prog-avanzada"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=GeorgeGC-ctrl&amp;skin=blueprint-cad&amp;i=1&amp;r=Proyecto-prog-avanzada&amp;mode=light" width="49%" alt="Sistema de inventario en C#"></picture></a></p>
 
 | Proyecto | Qué es | Tecnologías |
